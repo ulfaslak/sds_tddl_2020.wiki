@@ -1,0 +1,1 @@
+Follow [the guidelines](https://github.com/abjer/sds_eml_2020/wiki/Preparation-for-course) for the *Social Data Science: Econometrics and Machine Learning* course.
