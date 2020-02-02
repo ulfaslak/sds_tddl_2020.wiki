@@ -5,9 +5,9 @@ This page contains a list of the readings for each week. Books will only be refe
 ## Literature by session
 
 Week 1: *Introduction and deep learning for social scientists*
-- <author> <year>, <chapter> (<pages>)
+- No readings
 
-* Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
+Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
   * *Preparation:* 
     * Install text processing packages with the following command: 
       * `conda install -c anaconda nltk`
