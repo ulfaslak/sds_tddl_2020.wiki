@@ -6,3 +6,75 @@ This page contains a list of the readings for each week. Books will only be refe
 
 Week 1: *Introduction and deep learning for social scientists*
 - <author> <year>, <chapter> (<pages>)
+
+* Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
+  * *Preparation:* 
+    * Install text processing packages with the following command: 
+      * `conda install -c anaconda nltk`
+      * `conda install -c conda-forge spacy`
+      * `conda install -c anaconda gensim`
+
+	*Brush-up reading*
+
+	* building regular expressions: https://web.stanford.edu/~jurafsky/slp3/2.pdf
+	* basic operations with strings, text files and webdata (especially chapter 3)
+		* https://www.nltk.org/book/ch01.html
+		* ** https://www.nltk.org/book/ch03.html **
+
+	*Introductory texts*
+	Pick one of the following texts.
+		*"Machine Translation: Mining Text for Social Theory" by James A. Evans and Pedro Aceves: https://www.annualreviews.org/doi/pdf/10.1146/annurev-soc-081715-074206
+		*"Text as Data" Matthew Gentzkow, Bryan T. Kelly and Matt Taddy: https://web.stanford.edu/~gentzkow/research/text-as-data.pdf
+		*"Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts ": Justin Grimmer and Brandon M. Stewart. https://web.stanford.edu/~jgrimmer/tad2.pdf
+
+
+* Week 7 (March. 16): *Text as Data 2*. [SR] -  Datadriven discovery and measurement
+This week we shall discuss how to do good and reliable measurement in text.
+	We will situate this discussion in relation to the many off-the-shelf methods for data mining: and in particular rulebased and lexical approaches and topic modelling.
+
+	Keywords are *measurement, prototyping, informations extraction, text clustering*
+		
+	**Readings**
+	- Blei 2012: "Probabilitic Topic Models"
+	- Nelson 2017: "Computational Grounded Theory: A Methodological Framework"
+	- (re)read Grimmer and Stewart 2013: "Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts"
+
+	**Inspirational**
+	- Large-Scale Computerized Text Analysis in Political Science: Opportunities and Challenges
+	- Gerlach, Peixoto and Altmann 2018: "A network approach to topic models"
+	- Egami et al 2018 preprint: How to Make Causal Inferences Using Texts
+
+* Week 9 (March. 23): *Text as Data 3*. [SR] -  Transfer Learning for Text Classification
+This session we shall discuss using NLP and supervised learning as measurement devices. We will cover recent progress in NLP using Transfer Learning. 
+
+**Readings**:
+- Sarkar, Dipanjan, Raghav Bali, and Tamoghna Ghosh. Hands-On Transfer Learning with Python. Chapter 4-5 and 7.
+- Wang and MAnning 2012: ["Baselines and Bigrams: Simple, Good Sentiment and Topic Classification"](https://www.aclweb.org/anthology/P12-2018)
+- Felbo et al. 2017: ["Using millions of emoji occurrences to learn any-domain representationsfor detecting sentiment, emotion and sarcasm"](https://arxiv.org/pdf/1708.00524.pdf)--- Deepmoji
+
+State-of-the-art language modelling
+
+- Devlin et al. 2018: ["BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"](https://arxiv.org/abs/1810.04805) 
+- Peters et al. 2017 ["Deep contextualized word representations"](https://arxiv.org/abs/1802.05365) -- ELMO
+- Howard and Ruder 2018: ["Universal Language Model Fine-tuning for Text Classification"](https://arxiv.org/pdf/1801.06146.pdf)
+
+
+* Week 10 (March. 30): *Text as Data 4*. [SR] - Bias in Meaurement. 
+Finally we shall discuss how to use Classifiers as measurement devices. Understanding differential bias accross e.g. social groups, gender and ethnicity. And methods for bias correction.
+
+Articles on Bias
+- Kiritchenko and Mohammed 2018: ["Examining Gender and Race Bias in Two Hundred Sentiment Analysis Systems"](https://arxiv.org/pdf/1805.04508.pdf)
+- On the issue in the NLP community: Bender and Friedman: ["Data Statements for Natural Language Processing:Toward Mitigating System Bias and Enabling Better Science"](https://openreview.net/pdf?id=By4oPeX9f)
+- Bolukbasi et al. 2016: "[Man is to woman as computer programmer is to homemaker]"(https://arxiv.org/abs/1607.06520)
+- Manzini et al. 2019: ["Black is to Criminal as Caucasian is to Police: Detecting and Removing Multiclass Bias in Word Embeddings"](https://arxiv.org/abs/1904.04047)
+- Johansen, Hovy and Søgaard 2015: ["Cross-lingual syntactic variation over age and gender"](https://www.aclweb.org/anthology/K15-1011)
+- Hovy and Søgaard 2015: ["Tagging performance correlates with author age"](https://www.aclweb.org/anthology/P15-2079)
+
+
+
+## Books
+- Nielsen, Michael. *Neural Networks and Deep Learning*, 2018. Web book available free [here](http://neuralnetworksanddeeplearning.com/)
+- Goodfellow, Ian, and Bengio, Yoshua, and Courville, Aaron. "Deep Learning". MIT Press, 2016. Web book available free [here](https://www.deeplearningbook.org/).
+- Jurafsky, Dan, and James H. Martin. *Speech and language processing*. Vol. 3. London: Pearson, 2014.
+- Krippendorff, Klaus. Content analysis: An introduction to its methodology. Sage publications, 2018.
+- Sarkar, Dipanjan, Raghav Bali, and Tamoghna Ghosh. Hands-On Transfer Learning with Python: Implement advanced deep learning and neural network models using TensorFlow and Keras. Packt Publishing Ltd, 2018.
