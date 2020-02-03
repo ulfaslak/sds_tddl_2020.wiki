@@ -7,11 +7,13 @@ This page contains a list of the readings for each week. Books will only be refe
 Week 1: *Introduction and deep learning for social scientists*
 - No readings
 
+<br>
 Week 2: *From logistic regression to neural networks*
-    * *Preparation:*
-        * Watch [3BLUE1BROWN's chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) video on neural networks
-        * Read [chapter 1](http://neuralnetworksanddeeplearning.com/chap1.html) of Michael Nielsen's book down to and including "A simple network to classify handwritten digits"
+  * *Preparation:*
+    * Watch [3BLUE1BROWN's chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) video on neural networks
+    * Read [chapter 1](http://neuralnetworksanddeeplearning.com/chap1.html) of Michael Nielsen's book down to and including "A simple network to classify handwritten digits"
 
+<br>
 Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
   * *Preparation:* 
     * Install text processing packages with the following command: 
@@ -32,7 +34,7 @@ Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
 		*"Text as Data" Matthew Gentzkow, Bryan T. Kelly and Matt Taddy: https://web.stanford.edu/~gentzkow/research/text-as-data.pdf
 		*"Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts ": Justin Grimmer and Brandon M. Stewart. https://web.stanford.edu/~jgrimmer/tad2.pdf
 
-
+<br>
 Week 7 (March. 16): *Text as Data 2*. [SR] -  Datadriven discovery and measurement
 This week we shall discuss how to do good and reliable measurement in text.
 	We will situate this discussion in relation to the many off-the-shelf methods for data mining: and in particular rulebased and lexical approaches and topic modelling.
