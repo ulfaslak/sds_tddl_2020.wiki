@@ -18,7 +18,7 @@ Week 2 (February 10): *From logistic regression to neural networks*
 
 Week 3 (February 17): *Gradient descent, backpropagation, and cost functions*
   * *Preparation:*
-    * Watch 3BLUE1BROWN’s chapter [2](https://www.youtube.com/watch?v=IHZwWFHWa-w&feature=youtu.be), [3](https://www.youtube.com/watch?v=Ilg3gGewQ5U&feature=youtu.be) and [4](https://www.youtube.com/watch?v=tIeHLnjs5U8&feature=youtu.be) videos on neural networks (again, at the very least, watch these!).
+    * Watch 3BLUE1BROWN’s chapter [2](https://www.youtube.com/watch?v=IHZwWFHWa-w&feature=youtu.be), [3](https://www.youtube.com/watch?v=Ilg3gGewQ5U&feature=youtu.be) and [4](https://www.youtube.com/watch?v=tIeHLnjs5U8&feature=youtu.be) videos on neural networks
     * Read the section [Learning with gradient descent](http://neuralnetworksanddeeplearning.com/chap1.html#learning_with_gradient_descent) in Chapter 1 in Nielsen's Book (the section "Implementing our network to classify digits" is optional for now)
 
 <br>
