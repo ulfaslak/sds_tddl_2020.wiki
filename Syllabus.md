@@ -28,7 +28,7 @@ Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
 		*"Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts ": Justin Grimmer and Brandon M. Stewart. https://web.stanford.edu/~jgrimmer/tad2.pdf
 
 
-* Week 7 (March. 16): *Text as Data 2*. [SR] -  Datadriven discovery and measurement
+Week 7 (March. 16): *Text as Data 2*. [SR] -  Datadriven discovery and measurement
 This week we shall discuss how to do good and reliable measurement in text.
 	We will situate this discussion in relation to the many off-the-shelf methods for data mining: and in particular rulebased and lexical approaches and topic modelling.
 
@@ -44,7 +44,7 @@ This week we shall discuss how to do good and reliable measurement in text.
 	- Gerlach, Peixoto and Altmann 2018: "A network approach to topic models"
 	- Egami et al 2018 preprint: How to Make Causal Inferences Using Texts
 
-* Week 9 (March. 23): *Text as Data 3*. [SR] -  Transfer Learning for Text Classification
+Week 9 (March. 23): *Text as Data 3*. [SR] -  Transfer Learning for Text Classification
 This session we shall discuss using NLP and supervised learning as measurement devices. We will cover recent progress in NLP using Transfer Learning. 
 
 **Readings**:
