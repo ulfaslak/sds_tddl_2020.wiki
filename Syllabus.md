@@ -9,14 +9,22 @@ Week 1: *Introduction and deep learning for social scientists*
 
 <br>
 
-Week 2: *From logistic regression to neural networks*
+Week 2 (February 10): *From logistic regression to neural networks*
   * *Preparation:*
     * Watch [3BLUE1BROWN's chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) video on neural networks
     * Read [chapter 1](http://neuralnetworksanddeeplearning.com/chap1.html) of Michael Nielsen's book down to and including "A simple network to classify handwritten digits"
 
 <br>
 
-Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
+Week 3 (February 17): *Gradient descent, backpropagation, and cost functions*
+  * *Preparation:*
+    * Watch 3BLUE1BROWN’s chapter [2](https://www.youtube.com/watch?v=IHZwWFHWa-w&feature=youtu.be), [3](https://www.youtube.com/watch?v=Ilg3gGewQ5U&feature=youtu.be) and [4](https://www.youtube.com/watch?v=tIeHLnjs5U8&feature=youtu.be) videos on neural networks (again, at the very least, watch these!).
+    * Read the section [Learning with gradient descent](http://neuralnetworksanddeeplearning.com/chap1.html#learning_with_gradient_descent) in Chapter 1 in Nielsen's Book (the section "Implementing our network to classify digits" is optional for now)
+
+
+<br>
+
+Week 6 (March 9): *Text as Data 1*. [SR] -  fundamentals
   * *Preparation:* 
     * Install text processing packages with the following command: 
       * `conda install -c anaconda nltk`
@@ -39,20 +47,18 @@ Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
 <br>
 
 Week 7 (March. 16): *Text as Data 2*. [SR] -  Datadriven discovery and measurement
-This week we shall discuss how to do good and reliable measurement in text.
-	We will situate this discussion in relation to the many off-the-shelf methods for data mining: and in particular rulebased and lexical approaches and topic modelling.
 
-	Keywords are *measurement, prototyping, informations extraction, text clustering*
+This week we shall discuss how to do good and reliable measurement in text. We will situate this discussion in relation to the many off-the-shelf methods for data mining: and in particular rulebased and lexical approaches and topic modelling. Keywords are *measurement, prototyping, informations extraction, text clustering*
 		
-	**Readings**
-	- Blei 2012: "Probabilitic Topic Models"
-	- Nelson 2017: "Computational Grounded Theory: A Methodological Framework"
-	- (re)read Grimmer and Stewart 2013: "Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts"
+**Readings**
+- Blei 2012: "Probabilitic Topic Models"
+- Nelson 2017: "Computational Grounded Theory: A Methodological Framework"
+- (re)read Grimmer and Stewart 2013: "Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts"
 
-	**Inspirational**
-	- Large-Scale Computerized Text Analysis in Political Science: Opportunities and Challenges
-	- Gerlach, Peixoto and Altmann 2018: "A network approach to topic models"
-	- Egami et al 2018 preprint: How to Make Causal Inferences Using Texts
+**Inspirational**
+- Large-Scale Computerized Text Analysis in Political Science: Opportunities and Challenges
+- Gerlach, Peixoto and Altmann 2018: "A network approach to topic models"
+- Egami et al 2018 preprint: How to Make Causal Inferences Using Texts
 
 <br>
 
