@@ -21,6 +21,15 @@ Week 3 (February 17): *Gradient descent, backpropagation, and cost functions*
     * Watch 3BLUE1BROWN’s chapter [2](https://www.youtube.com/watch?v=IHZwWFHWa-w&feature=youtu.be), [3](https://www.youtube.com/watch?v=Ilg3gGewQ5U&feature=youtu.be) and [4](https://www.youtube.com/watch?v=tIeHLnjs5U8&feature=youtu.be) videos on neural networks (again, at the very least, watch these!).
     * Read the section [Learning with gradient descent](http://neuralnetworksanddeeplearning.com/chap1.html#learning_with_gradient_descent) in Chapter 1 in Nielsen's Book (the section "Implementing our network to classify digits" is optional for now)
 
+<br>
+
+Week 4 (February 24): *Overfitting, regularization & getting started with Keras*
+  * *Preparation*
+    * Watch Siraj's [motivational video](https://www.youtube.com/watch?v=j_pJmXJwMLA) on Keras
+    * Check out the [Keras documentation](https://keras.io/). Read 'Home', 'Why use Keras', and 'Getting started -> Guide to Sequential model'
+    * Read the section on [Overfitting and Regularization](http://neuralnetworksanddeeplearning.com/chap3.html#overfitting_and_regularization) in Chapter 2 of Nielsen's book (stop before 'Other techniques for regularization')
+    * Read Chapter 3 [Why are deep neural networks hard to train](http://neuralnetworksanddeeplearning.com/chap5.html)? You can skip the two last sections.
+
 
 <br>
 
