@@ -8,12 +8,14 @@ Week 1: *Introduction and deep learning for social scientists*
 - No readings
 
 <br>
+
 Week 2: *From logistic regression to neural networks*
   * *Preparation:*
     * Watch [3BLUE1BROWN's chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) video on neural networks
     * Read [chapter 1](http://neuralnetworksanddeeplearning.com/chap1.html) of Michael Nielsen's book down to and including "A simple network to classify handwritten digits"
 
 <br>
+
 Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
   * *Preparation:* 
     * Install text processing packages with the following command: 
@@ -35,6 +37,7 @@ Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
 		*"Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts ": Justin Grimmer and Brandon M. Stewart. https://web.stanford.edu/~jgrimmer/tad2.pdf
 
 <br>
+
 Week 7 (March. 16): *Text as Data 2*. [SR] -  Datadriven discovery and measurement
 This week we shall discuss how to do good and reliable measurement in text.
 	We will situate this discussion in relation to the many off-the-shelf methods for data mining: and in particular rulebased and lexical approaches and topic modelling.
@@ -50,6 +53,8 @@ This week we shall discuss how to do good and reliable measurement in text.
 	- Large-Scale Computerized Text Analysis in Political Science: Opportunities and Challenges
 	- Gerlach, Peixoto and Altmann 2018: "A network approach to topic models"
 	- Egami et al 2018 preprint: How to Make Causal Inferences Using Texts
+
+<br>
 
 Week 9 (March. 23): *Text as Data 3*. [SR] -  Transfer Learning for Text Classification
 This session we shall discuss using NLP and supervised learning as measurement devices. We will cover recent progress in NLP using Transfer Learning. 
