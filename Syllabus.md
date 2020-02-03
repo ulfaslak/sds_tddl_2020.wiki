@@ -7,6 +7,11 @@ This page contains a list of the readings for each week. Books will only be refe
 Week 1: *Introduction and deep learning for social scientists*
 - No readings
 
+Week 2: *From logistic regression to neural networks*
+    * *Preparation:*
+        * Watch [3BLUE1BROWN's chapter 1](https://www.youtube.com/watch?v=aircAruvnKk) video on neural networks
+        * Read [chapter 1](http://neuralnetworksanddeeplearning.com/chap1.html) of Michael Nielsen's book down to and including "A simple network to classify handwritten digits"
+
 Week 6 (March. 9): *Text as Data 1*. [SR] -  fundamentals
   * *Preparation:* 
     * Install text processing packages with the following command: 
