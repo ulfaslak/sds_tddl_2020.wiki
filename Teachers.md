@@ -6,6 +6,6 @@
 
 [Ulf Aslak](http://forskning.ku.dk/find-en-forsker/?pure=da%2Fpersons%2Fulf-aslak-jensen(b952f37e-e556-4828-bfac-acdadb087fc8).html) (UA)
 
-![terne](https://www2.adm.ku.dk/selv/pls/prt_www40.hentindhold_cms?p_personid=567109)
+![terne](https://sodas.ku.dk/people/Terne_Sasha_Thorn_Jakobsen.jpg)
 
-[Terne Sasha Thorn Jakobsen](https://sodas.ku.dk/people/Terne_Sasha_Thorn_Jakobsen.jpg) (TJ)
+Terne Sasha Thorn Jakobsen(TJ)
