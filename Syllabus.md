@@ -30,6 +30,9 @@ Week 4 (February 24): *Overfitting, regularization & getting started with Keras*
     * Read the section on [Overfitting and Regularization](http://neuralnetworksanddeeplearning.com/chap3.html#overfitting_and_regularization) in Chapter 2 of Nielsen's book (stop before 'Other techniques for regularization')
     * Read Chapter 3 [Why are deep neural networks hard to train](http://neuralnetworksanddeeplearning.com/chap5.html)? You can skip the two last sections.
 
+<br>
+
+Week 5 (March 2): *Recurrent neural networks and concolutional neural networks*
 
 <br>
 
