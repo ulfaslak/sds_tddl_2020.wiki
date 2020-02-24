@@ -33,13 +33,13 @@ Week 4 (February 24): *Overfitting, regularization & getting started with Keras*
 <br>
 
 Week 5 (March 2): *Architectures and concepts*
-    * *Preparation*
-        * Read Nielsen 2018, [Chapter 6](http://neuralnetworksanddeeplearning.com/chap6.html) on CNNs
-        * Read Goodfellow 2016, [Chapter 10](http://www.deeplearningbook.org/contents/rnn.html) on RNNs
-        * Watch Xander Steenbrugge, ["Variational Autoencoders"](https://www.youtube.com/watch?v=9zKuYvjFFS8&feature=youtu.be)
-        * Watch Xander Steenbrugge, ["Learn how to morph faces with a Generative Adversarial Network!"](https://www.youtube.com/watch?v=dCKbRCUyop8&feature=youtu.be)
-        * Read Jason Brownlee, ["A Gentle Introduction to Transfer Learning for Deep Learning"](https://machinelearningmastery.com/transfer-learning-for-deep-learning/)
-        * Jason Brownlee, ["Transfer Learning in Keras with Computer Vision Models"](https://machinelearningmastery.com/how-to-use-transfer-learning-when-developing-convolutional-neural-network-models/)
+  * *Preparation*
+    * Read Nielsen 2018, [Chapter 6](http://neuralnetworksanddeeplearning.com/chap6.html) on CNNs
+    * Read Goodfellow 2016, [Chapter 10](http://www.deeplearningbook.org/contents/rnn.html) on RNNs
+    * Watch Xander Steenbrugge, ["Variational Autoencoders"](https://www.youtube.com/watch?v=9zKuYvjFFS8&feature=youtu.be)
+    * Watch Xander Steenbrugge, ["Learn how to morph faces with a Generative Adversarial Network!"](https://www.youtube.com/watch?v=dCKbRCUyop8&feature=youtu.be)
+    * Read Jason Brownlee, ["A Gentle Introduction to Transfer Learning for Deep Learning"](https://machinelearningmastery.com/transfer-learning-for-deep-learning/)
+    * Jason Brownlee, ["Transfer Learning in Keras with Computer Vision Models"](https://machinelearningmastery.com/how-to-use-transfer-learning-when-developing-convolutional-neural-network-models/)
 
 <br>
 
