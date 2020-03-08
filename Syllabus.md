@@ -70,9 +70,9 @@ Week 7 (March. 16): *Text as Data 2*. [SR] -  Datadriven discovery and measureme
 This week we shall discuss how to do good and reliable measurement in text. We will situate this discussion in relation to the many off-the-shelf methods for data mining: and in particular rulebased and lexical approaches and topic modelling. Keywords are *measurement, prototyping, informations extraction, text clustering*
 		
 **Readings**
+- Krippendorf 2004: Chapter 13 Validity. Chapter uploaded to Absalon.
 - Blei 2012: "Probabilitic Topic Models"
 - Nelson 2017: "Computational Grounded Theory: A Methodological Framework"
-- (re)read Grimmer and Stewart 2013: "Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts"
 
 **Inspirational**
 - Large-Scale Computerized Text Analysis in Political Science: Opportunities and Challenges
@@ -96,7 +96,7 @@ State-of-the-art language modelling
 - Howard and Ruder 2018: ["Universal Language Model Fine-tuning for Text Classification"](https://arxiv.org/pdf/1801.06146.pdf)
 
 
-* Week 10 (March. 30): *Text as Data 4*. [SR] - Bias in Meaurement. 
+Week 10 (March. 30): *Text as Data 4*. [SR] - Bias in Meaurement. 
 Finally we shall discuss how to use Classifiers as measurement devices. Understanding differential bias accross e.g. social groups, gender and ethnicity. And methods for bias correction.
 
 Articles on Bias
