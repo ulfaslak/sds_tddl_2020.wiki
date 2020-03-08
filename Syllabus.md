@@ -70,7 +70,7 @@ Week 7 (March. 16): *Text as Data 2*. [SR] -  Datadriven discovery and measureme
 This week we shall discuss how to do good and reliable measurement in text. We will situate this discussion in relation to the many off-the-shelf methods for data mining: and in particular rulebased and lexical approaches and topic modelling. Keywords are *measurement, prototyping, informations extraction, text clustering*
 		
 **Readings**
-- Krippendorf 2004: Chapter 13 Validity. Chapter uploaded to Absalon.
+- Krippendorf 2004: Chapter 2 on "Conceptual Foundations" and Chapter 13 "Validity". Chapters uploaded to Absalon.
 - Blei 2012: "Probabilitic Topic Models"
 - Nelson 2017: "Computational Grounded Theory: A Methodological Framework"
 
